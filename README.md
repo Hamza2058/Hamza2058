@@ -17,11 +17,12 @@
 ### 📂 Featured Projects
 | Project | Description | Tools |
 |---|---|---|
+| [EdTech Student Performance Analysis](https://github.com/Hamza2058/Exploratory-Data-Analytics/tree/main/EdTech-Student-Performance-Analysis) | Real-world student engagement and learning outcomes analysis for an EdTech foundation | Python, pandas, seaborn |
 | [Books Market Analysis](https://github.com/Hamza2058/Exploratory-Data-Analytics/tree/main/Books-Market-Analysis) | Sales, pricing & genre performance for a book retailer | Python, pandas, seaborn |
 | [Global Sports Performance](https://github.com/Hamza2058/Exploratory-Data-Analytics/tree/main/Global-Sports-Performance-Analysis) | Olympics data — country performance trends | Python, matplotlib |
 | [Retail Customer Behaviour](https://github.com/Hamza2058/Exploratory-Data-Analytics/tree/main/Retail-Customer-Behaviour-Analysis) | Shopping trends and customer segmentation | Python, seaborn |
 
----
+
 
 ### 📫 Let's work together
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
