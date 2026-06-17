@@ -18,8 +18,8 @@
 | Project | Description | Tools |
 |---|---|---|
 | [Books Market Analysis](https://github.com/Hamza2058/Exploratory-Data-Analytics/tree/main/Books-Market-Analysis) | Sales, pricing & genre performance for a book retailer | Python, pandas, seaborn |
-| [Global Sports Performance](https://github.com/Hamza2058/Exploratory-Data-Analytics/tree/main/Global-Sports-Performance-Anal...) | Olympics data — country performance trends | Python, matplotlib |
-| [Retail Customer Behaviour](https://github.com/Hamza2058/Exploratory-Data-Analytics/tree/main/Retail-Customer-Behaviour-Analy...) | Shopping trends and customer segmentation | Python, seaborn |
+| [Global Sports Performance](https://github.com/Hamza2058/Exploratory-Data-Analytics/tree/main/Global-Sports-Performance-Analysis) | Olympics data — country performance trends | Python, matplotlib |
+| [Retail Customer Behaviour](https://github.com/Hamza2058/Exploratory-Data-Analytics/tree/main/Retail-Customer-Behaviour-Analysis) | Shopping trends and customer segmentation | Python, seaborn |
 
 ---
 
