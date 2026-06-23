@@ -18,6 +18,7 @@
 | Project | Description | Tools |
 |---|---|---|
 | [EdTech Student Performance Analysis](https://github.com/Hamza2058/Exploratory-Data-Analytics/tree/main/EdTech-Student-Performance-Analysis) | Real-world student engagement and learning outcomes analysis for an EdTech foundation | Python, pandas, seaborn |
+| [Subscription Cohort Analysis](https://github.com/Hamza2058/Exploratory-Data-Analytics/tree/main/Subscription-Cohort-Analysis) | Churn, retention & revenue analysis for a SaaS subscription business | Python, pandas, seaborn |
 | [Books Market Analysis](https://github.com/Hamza2058/Exploratory-Data-Analytics/tree/main/Books-Market-Analysis) | Sales, pricing & genre performance for a book retailer | Python, pandas, seaborn |
 | [Global Sports Performance](https://github.com/Hamza2058/Exploratory-Data-Analytics/tree/main/Global-Sports-Performance-Analysis) | Olympics data — country performance trends | Python, matplotlib |
 | [Retail Customer Behaviour](https://github.com/Hamza2058/Exploratory-Data-Analytics/tree/main/Retail-Customer-Behaviour-Analysis) | Shopping trends and customer segmentation | Python, seaborn |
